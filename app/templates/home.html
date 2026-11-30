@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <link rel="script" href="{{ url_for('static', filename='js/script.js') }}">
     <title>Portfolio</title>
 </head>
 <body>
@@ -26,7 +27,7 @@
                 </div>
 
                 <div class="nav-right">
-                    <a href="{{ url_for('static', filename='image/resume.pdf') }}" target="_blank">Resume</a>
+                    <a href="{{ url_for('static', filename='image/Resume.pdf') }}" target="_blank">Resume</a>
                 </div>
             </nav>
     </header>
@@ -44,12 +45,12 @@
 
 
             <h1>Javeria Zia</h1>
-            <h4>Computer Science Student | Backend Developer <br>
-                | Database Enthusiast | Aspiring Cybersecurity Engineer  </h4>
-            <p>I am a Computer Science student passionate about backend development, database systems,<br>
-                and cybersecurity. I enjoy building secure web applications, designing relational databases, and <br>
-                continuously learning modern backend technologies. Currently, I am expanding my knowledge in <br>
-                Cybersecurity Fundamentals and strengthening my understanding of secure software development.</p>
+            <h4>Computer Science Student | SOC Analyst | <br>
+             Backend Developer </h4>
+            <p>I'm a Computer Science student specializing in cybersecurity. My coursework in database systems,
+                Artificial Intelligence, and Natural Language Processing has shaped how I approach Security:
+                from building secure Backend Applications to analyzing logs in Splunk and identifying suspicious
+                activity. I focus on applying what I learn in class to practical security problems.</p>
 
             <form>
                 <a href="#projects" class="btn">View Projects</a>
@@ -144,7 +145,7 @@
                 <!-- Card 4: Coursework -->
                 <div class="about-card">
                     <h4>Relevant coursework</h4>
-                    <p class="muted">Database Management Systems &middot; Data Structures &amp; Algorithms &middot; Object-Oriented Programming &middot; Software Engineering &middot; Software Project Management &middot; Fundamentals of Programming</p>
+                    <p class="muted">Database Management Systems &middot; Data Structures &amp; Algorithms &middot; Object-Oriented Programming &middot; Artifitial Intelligence &middot; Software Project Management &middot; Fundamentals of Programming</p>
                 </div>
 
             </div>
@@ -160,32 +161,32 @@
 
                 <div class="skill-card">
                     <h4>Programming Languages</h4>
-                    <p>Python &middot; C &middot; SQL &middot; HTML &middot; CSS</p>
+                    <p>Python &middot; C &middot; SQL &middot; HTML &middot; CSS &middot; JS</p>
                 </div>
 
                 <div class="skill-card highlighted">
                     <h4>Backend</h4>
-                    <p>Flask &middot; SQLAlchemy &middot; Flask-Login &middot; Flask-WTF &middot; Jinja2</p>
+                    <p>Flask &middot; SQLAlchemy &middot; Flask-Login &middot; Flask-WTF &middot; Jinja2 &middot; Supabase</p>
                 </div>
 
                 <div class="skill-card">
                     <h4>Database</h4>
-                    <p>SQLite &middot; Oracle &middot; Database Design &middot; Normalization &middot; SQL &middot; PostgreSQL</p>
+                    <p>SQLite &middot; Oracle &middot; Database Design &middot; Normalization &middot; SQL &middot; PostgreSQL </p>
                 </div>
 
                 <div class="skill-card">
                     <h4>Security</h4>
-                    <p>Authentication &middot; Authorization (RBAC) &middot; Hashing &middot; Parameterized Queries &middot; Audit Logging &middot; REST Api &middot; Encryption</p>
+                    <p>Authentication &middot; Authorization (RBAC) &middot; OAuth &middot; Hashing &middot; Parameterized Queries &middot; Audit Logging &middot; REST Api &middot; Encryption</p>
                 </div>
 
                 <div class="skill-card">
-                    <h4>Currently Learning</h4>
-                    <p>&middot; Cybersecurity Fundamentals</p>
+                    <h4>Artifitial Intelligence</h4>
+                    <p>&middot; Pridictive Analysis &middot; Security Monitoring  &middot; Threat Detection &middot; Feature Engineering </p>
                 </div>
 
                 <div class="skill-card">
                     <h4>Tools</h4>
-                    <p>Git &middot; GitHub &middot; VS Code &middot; Oracle SQL Developer &middot; Microsoft SQL Server &middot; Neon &middot; Vercel</p>
+                    <p>Git &middot; GitHub &middot; VS Code &middot; Oracle SQL Developer &middot; Microsoft SQL Server &middot; Neon &middot; Vercel &middot; AI Studio &middot; Collab &middot; Supabase</p>
                 </div>
 
             </div>
@@ -194,186 +195,257 @@
 
         <section id="projects">
 
-            <span class="section-label">FEATURED PROJECTS</span>
-            <h3>Project work that demonstrates backend, database, and security thinking.</h3>
+            <span class="section-label">PROJECTS</span>
+            <h3>Security, applications, and coursework. Tap a card to open its projects.</h3>
 
-            <!-- Featured project -->
-            <div class="project-card featured">
-                <span class="featured-tag">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <polygon points="12 2 15 8.5 22 9.3 17 14 18.2 21 12 17.8 5.8 21 7 14 2 9.3 9 8.5 12 2"/>
+            <!-- Category cards -->
+            <div class="pf-cards">
+
+                <button type="button" class="pf-card" data-modal="modal-security" aria-haspopup="dialog">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M12 2 4 5v6c0 5.5 3.4 10.7 8 12 4.6-1.3 8-6.5 8-12V5l-8-3z"/>
                     </svg>
-                    FEATURED PROJECT
-                </span>
+                    <span class="pf-card-title">Cybersecurity Projects</span>
+                    <span class="pf-card-text">Splunk monitoring and hands-on networking labs.</span>
+                    
+                </button>
 
-                <h4>Task Management App</h4>
-
-                <p>
-                    A Flask-based task management and collaboration system designed to help
-                    individuals and teams organize projects, manage work items, assign tasks,
-                    track progress, and collaborate through comments and file attachments.
-                </p>
-
-                <p class="tag-line">
-                    Authentication &amp; Authorization &middot;
-                    Project Management &middot;
-                    Role-Based Access Control &middot;
-                    Task Assignment &middot;
-                    Task Tracking &middot;
-                    Multi-table Relational Database &middot;
-                    CRUD Operations &middot;
-                    File Uploads &middot;
-                    OTP Verification &middot;
-                    Password Security &middot;
-                    Database Relationships
-                </p>
-
-                <p class="tech-stack">
-                    <strong>Tech Stack:</strong>
-                    Flask &middot;Python &middot;SQLAlchemy &middot;SQLite &middot;Jinja2 &middot;HTML &middot;CSS &middot;Bootstrap</p>
-
-                <div class="project-actions">
-
-                    <a href="#" target="_blank" class="btn btn-outline">
-                        In Progress
-                    </a>
-                </div>
-            </div>
-
-
-            <div class="project-card featured">
-                <span class="featured-tag">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <polygon points="12 2 15 8.5 22 9.3 17 14 18.2 21 12 17.8 5.8 21 7 14 2 9.3 9 8.5 12 2"/>
+                <button type="button" class="pf-card" data-modal="modal-apps" aria-haspopup="dialog">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <polyline points="4 17 10 11 4 5"/>
+                        <line x1="12" y1="19" x2="20" y2="19"/>
                     </svg>
-                    FEATURED PROJECT
-                </span>
+                    <span class="pf-card-title">Application Development</span>
+                    <span class="pf-card-text">Access control, rate limiting, and anomaly detection.</span>
+                    
+                </button>
 
-                <h4>Student Scholarship Hub</h4>
-                <p>A Flask-based scholarship management system designed to streamline scholarship applications and administration while following secure backend development practices.</p>
-
-                <p class="tag-line">RBAC &middot; Authentication &amp; Authorization &middot; Password Hashing &middot; REST API &middot; SQLAlchemy ORM &middot; Parameterized Queries &middot; Audit Logging &middot; CRUD Operations &middot; Multi-table Relational Database &middot; Encryption &middot; Database Migration &middot; PostgreSQL</p>
-
-                <p class="tech-stack"><strong>Tech Stack:</strong> Flask &middot; Python &middot; HTML &middot; CSS &middot; SQLite &middot; SQLAlchemy &middot; Jinja2 &middot; Bootstrap &middot; PostgreSQL</p>
-
-                <div class="project-actions">
-                    <a href="https://github.com/javeriazia26/Flask_Applications/tree/main/Student%20Scholaship%20Hub%20App" target="_blank" class="btn">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.5.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.4-1.2 3.4-1.2.6 1.7.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.7 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/>
-                        </svg>
-                        GitHub
-                    </a>
-                    <a href="https://scholarship-hub-nu.vercel.app/" target="_blank" class="btn btn-outline">Demo</a>
-                </div>
-            </div>
-
-
-    
-            <!-- Secondary projects -->
-
-            <!--<div class="project-card">
-                <h4>Portfolio</h4>
-                <p>Developed a responsive portfolio website using Flask, HTML, CSS, and Jinja2. Demonstrated proficiency in backend development and frontend design.</p>
-                <p class="tech-stack"><strong>Tech Stack:</strong> Flask &middot; Python &middot; HTML &middot; CSS &middot; Jinja2 &middot; Bootstrap</p>
-                <div class="project-actions">
-                    <a href="https://github.com/javeriazia26/Portfolio/tree/main" target="_blank" class="btn btn-outline">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.5.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.4-1.2 3.4-1.2.6 1.7.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.7 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/>
-                        </svg>
-                        GitHub
-                    </a>
-                </div>
-            </div> -->
-
-            <div class="project-card">
-                <h4>Scholarship Funding Management System</h4>
-                <p>A comprehensive database project focused on designing and implementing a normalized relational database for managing scholarship funding records, with practical deployment across systems using Oracle Data Pump and schema migration.</p>
-                <p class="tag-line">Database Design &middot; ER Diagram &middot; 1NF/2NF/3NF &middot; SQL Queries &middot; Relationships &middot; Data Integrity &middot; Schema Deployment &middot; Data Pump</p>
-                <p class="tech-stack"><strong>Tech Stack:</strong> SQL &middot; Oracle Database &middot; Oracle Data Pump &middot; Schema Migration</p>
-                <div class="project-actions">
-                    <a href="https://github.com/javeriazia26/DBS_Labs/tree/main/SFMS " target="_blank" class="btn btn-outline">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.5.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.4-1.2 3.4-1.2.6 1.7.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.7 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/>
-                        </svg>
-                        GitHub
-                    </a>
-                </div>
-            </div>
-
-
-
-            <!-- Other projects -->
-
-            <h4 class="other-projects-heading">Other Projects</h4>
-
-            
-            
-            <div class="project-card">
-                <h4>Networking Labs</h4>
-                <p>Collection of experiments and implementations of networking basics and further explored network configurations, routing, enterprise and security projects with Cisco Packet Tracer.</p>
-
-                <div class="project-actions">
-                    <a href="https://github.com/javeriazia26/Networking_Labs " target="_blank" class="btn btn-outline">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.5.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.4-1.2 3.4-1.2.6 1.7.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.7 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/>
-                        </svg>
-                        GitHub
-                    </a>
-                </div>
-            </div>
-            <br>
-
-                <div class="other-projects-grid">
-
-
-                <div class="other-project-card">
-                    <h5>PyGUI Labs</h5>
-                    <p>Developed GUI based application in Python with OOP concepts.</p>
-                    <a href="https://github.com/javeriazia26/PyGUI_Labs" target="_blank" class="btn-link">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.5.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.4-1.2 3.4-1.2.6 1.7.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.7 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/>
-                        </svg>
-                        GitHub
-                    </a>
-                </div>
-
-                <div class="other-project-card">
-                    <h5>CGUI Labs</h5>
-                    <p>Developed GUI based application in C with FOP concepts.</p>
-                    <a href="https://github.com/javeriazia26/CGUI_Labs" target="_blank" class="btn-link">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.5.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.4-1.2 3.4-1.2.6 1.7.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.7 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/>
-                    </svg>       
-                    GitHub
-                </a>
-                </div>
-
-                <!-- <div class="other-project-card">
-                    <h5>Library Management System (Python)</h5>
-                    <p>Application that manage User, Books and their information.</p>
-                    <a href="https://github.com/javeriazia26/GUI_Base_with_Python/tree/main/Liabrary_Management_System" target="_blank" class="btn-link">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.5.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.4-1.2 3.4-1.2.6 1.7.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.7 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/>
-                    </svg>      
-                    GitHub
-                    </a>
-                </div>
-
-                <div class="other-project-card">
-                    <h5>Bank Management System (Python)</h5>
-                    <p>Application where user can check account info and track their saving with basic features.</p>
-                    <a href="https://github.com/javeriazia26/GUI_Base_with_Python/tree/main/Bank%20Account%20Management" target="_blank" class="btn-link">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.5.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.4-1.2 3.4-1.2.6 1.7.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.7 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/>
-                    </svg> 
-                    GitHub
-                    </a>
-                </div> -->
+                <button type="button" class="pf-card" data-modal="modal-course" aria-haspopup="dialog">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M22 10 12 5 2 10l10 5 10-5Z"/>
+                        <path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/>
+                    </svg>
+                    <span class="pf-card-title">Course Projects</span>
+                    <span class="pf-card-text">AI, Compiler, Database Management System, OOP, FOP.</span>
+                    
+                </button>
 
             </div>
+
+            <!-- ===================== WINDOW 1: CYBERSECURITY ===================== -->
+            <dialog class="pf-modal" id="modal-security" aria-labelledby="modal-security-title">
+                <div class="pf-modal-head">
+                    <h4 id="modal-security-title">Cybersecurity Projects</h4>
+                    <button type="button" class="pf-close" aria-label="Close window">&times;</button>
+                </div>
+                <div class="pf-modal-body">
+                    <ul class="pf-list">
+
+                        <li class="pf-item">
+                            <div class="pf-item-head">
+                                <h5>ScholarHub User Activity Review</h5>
+                                <span class="pf-status">In progress</span>
+                            </div>
+                            <p>Splunk project that collects and analyzes user activity logs from Student Scholarship Hub to review logins, access patterns, and suspicious behavior.</p>
+                            <p class="pf-tags">Splunk &middot; Log Analysis &middot; Monitoring &middot; Audit Logging</p>
+
+                            <div class="pf-links">
+                                <a href="https://github.com/javeriazia26/Splunk_Labs/tree/main/ScholarHub%20User%20Activity%20Review" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+                            </div>
+                        </li>
+
+                        <li class="pf-item">
+                            <div class="pf-item-head">
+                                <h5>Inter VLAN Routing</h5>
+                            </div>
+                            <p> Configuration of a VLAN-based network using Cisco Packet Tracer.</p>
+                            <p class="pf-tags">Cisco Packet Tracer &middot; Routing &middot; Network Security</p>
+                            <div class="pf-links">
+                                <a href="https://github.com/javeriazia26/Networking_Labs/tree/main/Inter%20VLAN%20Routing" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+                            </div>
+                        </li>
+
+                        <li class="pf-item">
+                            <div class="pf-item-head">
+                                <h5>Enterprise Network</h5>
+                            </div>
+                            <p>Network simulation designed to demonstrate the configuration of a small enterprise network with wired and wireless clients.</p>
+                            <p class="pf-tags">Cisco Packet Tracer &middot; Routing &middot; Network Security</p>
+                            <div class="pf-links">
+                                <a href="https://github.com/javeriazia26/Networking_Labs/tree/main/Enterprise%20Network" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+                            </div>
+                        </li>
+
+                        <li class="pf-item">
+                            <div class="pf-item-head">
+                                <h5>Network Security</h5>
+                            </div>
+                            <p>Network Security project demonstrating VLAN segmentation, inter-VLAN routing, DHCP, secure remote administration with SSH, switch port security, unused-port hardening, and basic ACL-based traffic filtering.</p>
+                            <p class="pf-tags">Cisco Packet Tracer &middot; Routing &middot; Network Security</p>
+                            <div class="pf-links">
+                                <a href="https://github.com/javeriazia26/Networking_Labs/tree/main/Network%20Security" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+                            </div>
+                        </li>
+
+                    </ul>
+                </div>
+            </dialog>
+
+            <!-- ===================== WINDOW 2: APPLICATIONS ===================== -->
+            <dialog class="pf-modal" id="modal-apps" aria-labelledby="modal-apps-title">
+                <div class="pf-modal-head">
+                    <h4 id="modal-apps-title">Application Development</h4>
+                    <button type="button" class="pf-close" aria-label="Close window">&times;</button>
+                </div>
+                <div class="pf-modal-body">
+
+                    <ul class="pf-list">
+
+                        <li class="pf-item">
+                            <div class="pf-item-head">
+                                <h5>Jirzo</h5>
+                                <span class="pf-status">In progress</span>
+                            </div>
+                            <!-- TODO: replace with your real description of Jirzo -->
+                            <p>An agent that will investigate user login behavior using AI to identify potentially unusual login attempts with Supervised Learning.</p>
+                            <p class="pf-tags">Agent &middot; Access Control &middot; Rate Limiting &middot; Anomaly Detection</p>
+                            <div class="pf-links">
+                             <a href="https://github.com/javeriazia26/AI_Labs/tree/main/JIRZO" target="_blank" rel="noopener" class="btn">GitHub</a>   
+                            </div>
+
+                        </li>
+                        <li class="pf-item">
+                            <div class="pf-item-head">
+                            <h5>Jirflux App</h5>
+                                
+                            </div>
+                            <p>JirFlux lets teams plan projects, break them into work items, assign people, discuss the work and attach files, with access that is controlled per project instead of by one global admin and user split.</p>
+                            <p class="pf-tags">Flask &middot; RBAC &middot; OAuth &middot; OTP Verification &middot; 2FA &middot; Encryption &middot; File Uploads &middot; SQLAlchemy</p>
+                            
+                            <div class="pf-links">
+                            <a href="https://github.com/javeriazia26/Flask_Applications/tree/main/JirFlux%20App" target="_blank" rel="noopener" class="btn">GitHub</a>
+                            <a href="https://jirflux.vercel.app/" target="_blank" rel="noopener" class="btn btn-outline">Demo</a>
+                            </div>
+                        </li>
+
+                        <li class="pf-item">
+                            <div class="pf-item-head">
+                                <h5>Student Scholarship Hub</h5>
+                            </div>
+                            <p>ScholarHub is a Flask-based web application developed to manage student scholarships, academic records, and administrative operations.</p>
+                           
+                            <p class="pf-tags">Flask &middot; RBAC &middot; Password Hashing &middot; REST API &middot; Encryption &middot; OTP Verification &middot; Audit Logging &middot; PostgreSQL</p>
+                            <div class="pf-links">
+                            <a href="https://github.com/javeriazia26/Flask_Applications/tree/main/Student%20Scholaship%20Hub%20App" target="_blank" rel="noopener" class="btn">GitHub</a>
+                            <a href="https://scholarship-hub-nu.vercel.app/" target="_blank" rel="noopener" class="btn btn-outline">Demo</a>
+                            </div>
+                        </li>
+
+
+                    </ul>
+                </div>
+            </dialog>
+
+            <!-- ===================== WINDOW 3: COURSE PROJECTS ===================== -->
+            <dialog class="pf-modal" id="modal-course" aria-labelledby="modal-course-title">
+                <div class="pf-modal-head">
+                    <h4 id="modal-course-title">Course Projects</h4>
+                    <button type="button" class="pf-close" aria-label="Close window">&times;</button>
+                </div>
+                <div class="pf-modal-body">
+                    <ul class="pf-list">
+
+                        <li class="pf-item">
+                            <div class="pf-item-head">
+                                <h5>Compiler Design</h5>
+                                <span class="pf-status">In progress</span>
+                            </div>
+                            <!-- TODO: add title, description, and GitHub link -->
+                            <p>Compiler front end for tiny langugae using Flex for lexical analysis and Bison for parsing. Currently under development.</p>
+                            <p class="pf-tags">C &middot; Flex &middot; Bison</p>
+
+                            <div class="pf-links">
+
+                                <a href="https://github.com/javeriazia26/CC_Labs" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+                            </div>
+                        </li>
+
+                        <li class="pf-item">
+                            <div class="pf-item-head">
+                                <h5>Leclerc's Podium Predictor</h5>
+                            </div>
+                            <!-- TODO: add title, description, and GitHub link -->
+                            <p>Predicts whether Charles Leclerc will finish on the podium in an F1 race using a decision tree. 73% accuracy, 67.81% precision, 89.21% recall. </p>
+                            <p class="pf-tags">AI-Studio &middot; Supervised Learning &middot; Decision Tree </p>
+                            <div class="pf-links">
+
+                                <a href="https://github.com/javeriazia26/AI_Labs/tree/main/Podium%20Predictor" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+                            </div>
+
+                        </li>
+
+                        <li class="pf-item">
+                            <div class="pf-item-head">
+                                <h5>Scholarship Funding Management System</h5>
+                            </div>
+                            <p>Normalized relational database for scholarship funding records, deployed across systems with Oracle Data Pump and schema migration.</p>
+                            <p class="pf-tags">Oracle &middot; SQL &middot; ER Diagram &middot; 3NF &middot; Data Pump</p>
+                            <div class="pf-links">
+                                <a href="https://github.com/javeriazia26/DBS_Labs/tree/main/SFMS" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+                            </div>
+                        </li>
+
+                        <li class="pf-item">
+                            <div class="pf-item-head">
+                                <h5>Bank Account Management System</h5>
+                            </div>
+                            <p>Simple Banking Environment where users can create accounts, deposit money, withdraw money, and check balances.</p>
+                            <p class="pf-tags">Python &middot; OOP &middot; GUI &middot; Tkinter</p>
+                            <div class="pf-links">
+                                <a href="https://github.com/javeriazia26/PyGUI_Labs/tree/main/Bank%20Account%20Management" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+                            </div>
+                        </li>
+
+                         <li class="pf-item">
+                            <div class="pf-item-head">
+                                <h5>Library Management System</h5>
+                            </div>
+                            <p>User-friendly Interface for managing books, members, and borrowing transactions while demonstrating Object-Oriented Programming concepts.</p>
+                            <p class="pf-tags">Python &middot; OOP &middot; GUI &middot; Tkinter</p>
+                            <div class="pf-links">
+                                <a href="https://github.com/javeriazia26/PyGUI_Labs/tree/main/Liabrary_Management_System" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+                            </div>
+                        </li>
+
+                        <li class="pf-item">
+                            <div class="pf-item-head">
+                                <h5>FUUAST Student GPA Record System</h5>
+                            </div>
+                            <p>Graphical User Interface (GUI) for entering and displaying student academic information such as name, father's name, roll number, program, semester, and GPA.</p>
+                            <p class="pf-tags">C &middot; FOP &middot; GUI &middot; GTK </p>
+                            <div class="pf-links">
+                                <a href="https://github.com/javeriazia26/CGUI_Labs/tree/main/Student_GPA_System" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+                            </div>
+                        </li>  
+
+                        <li class="pf-item">
+                            <div class="pf-item-head">
+                                <h5>Tic Tac Toe</h5>
+                            </div>
+                            <p> The game provides a graphical 3×3 board where two players can play against each other by taking turns as X and O.</p>
+                            <p class="pf-tags">C &middot; FOP &middot; GUI &middot; GTK </p>
+                            <div class="pf-links">
+                                <a href="https://github.com/javeriazia26/CGUI_Labs/tree/main/tic_tac_toe_game" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+                            </div>
+                        </li>
+
+
+
+                    </ul>
+                </div>
+            </dialog>
 
         </section>
-
 
         <section id="certificates" class="section">
             <div class="container">
@@ -515,3 +587,35 @@
 
 </body>
 </html>
+
+<script>
+    
+    (function () {
+        var root = document.documentElement;
+
+        document.querySelectorAll('#projects .pf-card').forEach(function (card) {
+            card.addEventListener('click', function () {
+                var modal = document.getElementById(card.dataset.modal);
+                modal.showModal();
+                root.classList.add('pf-lock');
+            });
+        });
+
+        document.querySelectorAll('#projects .pf-modal').forEach(function (modal) {
+            // Close button
+            modal.querySelector('.pf-close').addEventListener('click', function () {
+                modal.close();
+            });
+
+            // Click on the dark backdrop closes the window
+            modal.addEventListener('click', function (e) {
+                if (e.target === modal) modal.close();
+            });
+
+            // Esc key and all other closes end up here
+            modal.addEventListener('close', function () {
+                root.classList.remove('pf-lock');
+            });
+        });
+    })();
+</script>

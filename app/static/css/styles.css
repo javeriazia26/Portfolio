@@ -20,6 +20,16 @@
    BASE / RESET
    ========================================================================== */
 
+html {
+    scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
 * {
     box-sizing: border-box;
 }
@@ -392,113 +402,245 @@ nav {
 }
 
 
-/* ==========================================================================
-   PROJECTS SECTION
-   ========================================================================== */
 
-#projects h3 {
-    font-size: 32px;
-    font-weight: 700;
-    line-height: 1.3;
-    margin-bottom: 40px;
-    max-width: 700px;
+/* ---- Category cards ---- */
+.pf-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 8px;
 }
 
-.project-card {
+.pf-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 28px;
+    text-align: left;
+    font: inherit;
+    color: var(--text-main);
     background: var(--card-bg);
     border: 1px solid var(--card-border);
     border-radius: 16px;
-    padding: 32px;
-    margin-top: 28px;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease;
 }
 
-.project-card.featured {
+.pf-card:hover,
+.pf-card:focus-visible {
     background: var(--accent-bg);
     border-color: var(--accent-border);
 }
 
-.featured-tag {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
+.pf-card:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.pf-card svg {
     color: var(--accent);
-    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.pf-card-title {
+    font-size: 18px;
     font-weight: 700;
-    letter-spacing: 0.5px;
-    margin-bottom: 12px;
 }
 
-.project-card h4 {
-    color: var(--text-main);
-    font-size: 22px;
-    margin-bottom: 12px;
-}
-
-.project-card > p {
+.pf-card-text {
     color: var(--text-muted);
+    font-size: 15px;
     line-height: 1.6;
-    margin-bottom: 14px;
 }
 
-.project-card .tag-line {
-    color: var(--text-muted);
-    font-size: 14px;
-    margin-bottom: 10px;
-}
-
-.project-card .tech-stack {
-    font-size: 14px;
-    color: var(--text-muted);
-    margin-bottom: 20px;
-}
-
-.project-card .tech-stack strong {
-    color: var(--text-main);
-}
-
-.project-actions {
-    display: flex;
-    gap: 12px;
-}
-
-.other-projects-heading {
-    color: var(--text-main);
-    font-size: 20px;
-    margin: 56px 0 24px 0;
-}
-
-.other-projects-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    row-gap: 20px;
-}
-
-.other-project-card {
-    background: var(--card-bg);
-    border: 1px solid var(--card-border);
-    border-radius: 12px;
-    padding: 20px 24px;
-}
-
-.other-project-card h5 {
-    color: var(--text-main);
-    font-size: 16px;
-    margin-bottom: 8px;
-}
-
-.other-project-card p {
-    color: var(--text-muted);
-    font-size: 14px;
-    margin-bottom: 14px;
-}
-
-.btn-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
+.pf-card-count {
+    margin-top: auto;
+    padding-top: 8px;
     color: var(--text-muted);
     font-size: 13px;
+}
+
+
+/* ---- Full-screen window ---- */
+.pf-modal {
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    overflow: hidden;
+    background: var(--bg-color);
+    color: var(--text-main);
+    color-scheme: dark;
+}
+
+.pf-modal[open] {
+    display: flex;
+    flex-direction: column;
+    animation: pf-pop 0.2s ease;
+}
+
+.pf-modal::backdrop {
+    background: var(--bg-color);
+}
+
+@keyframes pf-pop {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: none; }
+}
+
+.pf-modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--card-border);
+    background: var(--bg-color);
+}
+
+.pf-modal-head h4 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.pf-close {
+    width: 40px;
+    height: 40px;
+    font-size: 26px;
+    line-height: 1;
+    color: var(--text-main);
+    background: transparent;
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.pf-close:hover,
+.pf-close:focus-visible {
+    background: var(--accent-bg);
+    border-color: var(--accent-border);
+}
+
+.pf-close:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.pf-modal-body {
+    flex: 1;
+    padding: 32px 24px 48px;
+    overflow-y: auto;
+}
+
+/* keep lines readable on wide screens */
+.pf-modal-body > .pf-list,
+.pf-modal-body > .pf-intro {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+html.pf-lock {
+    overflow: hidden;
+}
+
+.pf-intro {
+    margin-bottom: 20px;
+    color: var(--text-muted);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* ---- Project list inside the window ---- */
+.pf-list {
+    display: grid;
+    gap: 16px;
+}
+
+.pf-item {
+    padding: 24px 28px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+}
+
+.pf-item-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.pf-item-head h5 {
+    margin: 0;
+    color: var(--text-main);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.pf-status {
+    padding: 2px 12px;
+    color: var(--text-muted);
+    font-size: 12px;
+    font-weight: 600;
+    background: var(--accent-bg);
+    border: 1px solid var(--accent-border);
+    border-radius: 999px;
+}
+
+.pf-item p {
+    margin-top: 10px;
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.pf-item .pf-tags {
+    color: var(--text-main);
+    font-size: 13px;
+    opacity: 0.75;
+}
+
+.pf-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.pf-links .btn {
+    padding: 9px 18px;
+    font-size: 13px;
+}
+
+
+/* ---- Responsive ---- */
+@media (max-width: 760px) {
+    .pf-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .pf-modal-body {
+        padding: 24px 16px 40px;
+    }
+
+    .pf-item {
+        padding: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pf-modal[open] { animation: none; }
+    .pf-card,
+    .pf-close { transition: none; }
 }
 /* ==========================================================================
    CERTIFICATIONS TIMELINE
