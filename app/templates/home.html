@@ -1,621 +1,159 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
-    <link rel="script" href="{{ url_for('static', filename='js/script.js') }}">
-    <title>Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Javeria Zia – Backend, databases, security</title>
+<meta name="claude:search" content="Personal portfolio of Javeria Zia, a computer science student focused on backend development, databases and cybersecurity. Scroll through a glowing black hole hero, skills, projects in tabs, certificates and contact links. Dark near-black design with one red accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
 </head>
 <body>
-    <header>
-        
-            <nav>
-                <div class="nav-left">
-                    <img src="{{ url_for('static', filename='image/logo_128.png') }}" alt="Logo" class="logo-small"  width="32" height="32">
-                    <span><b>Javeria Zia</b></span>
-                </div>
-                    
-                <div class="nav-center">
-                    <a href="#about"> About</a> </li>
-                    <a href="#skills"> Skills</a> </li>
-                    <a href="#projects"> Projects</a> </li>
-                    <a href="#certificates"> Certificates</a> </li>
-                    <a href="#github"> GitHub</a> </li>
-                    <a href="#contact"> Contact</a> </li>
-                    
-                </div>
 
-                <div class="nav-right">
-                    <a href="{{ url_for('static', filename='image/Resume.pdf') }}" target="_blank">Resume</a>
-                </div>
-            </nav>
-    </header>
-
-    <main>
-        <section id="home">
-            <div class="tag-badge">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="2" y="3" width="20" height="6" rx="2"/>
-                <rect x="2" y="15" width="20" height="6" rx="2"/>
-                <line x1="6" y1="6" x2="6.01" y2="6"/>
-                <line x1="6" y1="18" x2="6.01" y2="18"/>
-                </svg>  BACKEND &middot; DATABASES &middot; SECURITY
-            </div>
-
-
-            <h1>Javeria Zia</h1>
-            <h4>Computer Science Student | SOC Analyst | <br>
-             Backend Developer </h4>
-            <p>I'm a Computer Science student specializing in cybersecurity. My coursework in database systems,
-                Artificial Intelligence, and Natural Language Processing has shaped how I approach Security:
-                from building secure Backend Applications to analyzing logs in Splunk and identifying suspicious
-                activity. I focus on applying what I learn in class to practical security problems.</p>
-
-            <form>
-                <a href="#projects" class="btn">View Projects</a>
-                <a href ="https://raw.githubusercontent.com/javeriazia26/Resume/main/Resume.pdf" target="_blank" class="btn">Download Resume</a>
-            </form>
-
-            <div class="feature-badges">
-                <div class="feature-badge">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <rect x="2" y="3" width="20" height="6" rx="2"/>
-                        <rect x="2" y="15" width="20" height="6" rx="2"/>
-                        <line x1="6" y1="6" x2="6.01" y2="6"/>
-                        <line x1="6" y1="18" x2="6.01" y2="18"/>
-                    </svg>
-                    Backend Development
-                </div>
-                <div class="feature-badge">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <ellipse cx="12" cy="5" rx="9" ry="3"/>
-                        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
-                        <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/>
-                    </svg>
-                    Relational Design
-                </div>
-                <div class="feature-badge">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <path d="M12 2 4 5v6c0 5.5 3.4 10.7 8 12 4.6-1.3 8-6.5 8-12V5l-8-3z"/>
-                    </svg>
-                    Secure Systems
-                </div>
-            </div>
-
-        </section>
-
-
-        <section id="about">
-
-            <h5>About Me</h5>
-            <h3>Focused on secure, scalable backend systems.</h3>
-
-            <div class="about-grid">
-
-                <!-- Card 1: Intro text -->
-                <div class="about-card">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="card-icon">
-                        <polyline points="4 17 10 11 4 5"/>
-                        <line x1="12" y1="19" x2="20" y2="19"/>
-                    </svg>
-                    <p>I am pursuing a BS in Computer Science at Federal Urdu University of Arts, Science and Technology with a CGPA of 3.67/4.00. I enjoy solving real-world problems through software while focusing on secure and scalable application development. I am continuously improving my skills by building projects rather than only following tutorials.</p>
-                </div>
-
-                <!-- Card 2: Primary interests -->
-                <div class="about-card">
-                    <h4>Primary interests</h4>
-                    <ul class="interest-list">
-                        <li>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <rect x="2" y="3" width="20" height="6" rx="2"/>
-                                <rect x="2" y="15" width="20" height="6" rx="2"/>
-                                <line x1="6" y1="6" x2="6.01" y2="6"/>
-                                <line x1="6" y1="18" x2="6.01" y2="18"/>
-                            </svg>
-                            Backend Development
-                        </li>
-                        <li>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <ellipse cx="12" cy="5" rx="9" ry="3"/>
-                                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
-                                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/>
-                            </svg>
-                            Database Design
-                        </li>
-                        <li>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M12 2 4 5v6c0 5.5 3.4 10.7 8 12 4.6-1.3 8-6.5 8-12V5l-8-3z"/>
-                            </svg>
-                            Cybersecurity
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Card 3: University -->
-                <div class="about-card">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="card-icon">
-                        <path d="M22 10 12 5 2 10l10 5 10-5Z"/>
-                        <path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/>
-                    </svg>
-                    <h4>Federal Urdu University of Arts, Science and Technology</h4>
-                    <p class="muted">Bachelor of Science in Computer Science &middot; CGPA: 3.67 / 4.00</p>
-                </div>
-
-                <!-- Card 4: Coursework -->
-                <div class="about-card">
-                    <h4>Relevant coursework</h4>
-                    <p class="muted">Database Management Systems &middot; Data Structures &amp; Algorithms &middot; Object-Oriented Programming &middot; Artifitial Intelligence &middot; Software Project Management &middot; Fundamentals of Programming</p>
-                </div>
-
-            </div>
-
-        </section>
-
-        <section id="skills">
-
-            <span class="section-label">TECHNICAL SKILLS</span>
-            <h3>Backend foundations with database and security depth.</h3>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <h4>Programming Languages</h4>
-                    <p>Python &middot; C &middot; SQL &middot; HTML &middot; CSS &middot; JS</p>
-                </div>
-
-                <div class="skill-card highlighted">
-                    <h4>Backend</h4>
-                    <p>Flask &middot; SQLAlchemy &middot; Flask-Login &middot; Flask-WTF &middot; Jinja2 &middot; Supabase</p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>Database</h4>
-                    <p>SQLite &middot; Oracle &middot; Database Design &middot; Normalization &middot; SQL &middot; PostgreSQL </p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>Security</h4>
-                    <p>Authentication &middot; Authorization (RBAC) &middot; OAuth &middot; Hashing &middot; Parameterized Queries &middot; Audit Logging &middot; REST Api &middot; Encryption</p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>Artifitial Intelligence</h4>
-                    <p>&middot; Pridictive Analysis &middot; Security Monitoring  &middot; Threat Detection &middot; Feature Engineering </p>
-                </div>
-
-                <div class="skill-card">
-                    <h4>Tools</h4>
-                    <p>Git &middot; GitHub &middot; VS Code &middot; Oracle SQL Developer &middot; Microsoft SQL Server &middot; Neon &middot; Vercel &middot; AI Studio &middot; Collab &middot; Supabase</p>
-                </div>
-
-            </div>
-
-        </section>
-
-        <section id="projects">
-
-            <span class="section-label">PROJECTS</span>
-            
-
-            <!-- Category cards -->
-            <div class="pf-cards">
-
-                <button type="button" class="pf-card" data-modal="modal-security" aria-haspopup="dialog">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <path d="M12 2 4 5v6c0 5.5 3.4 10.7 8 12 4.6-1.3 8-6.5 8-12V5l-8-3z"/>
-                    </svg>
-                    <span class="pf-card-title">Cybersecurity Projects</span>
-                    <span class="pf-card-text">Splunk monitoring and hands-on networking labs.</span>
-                    
-                </button>
-
-                <button type="button" class="pf-card" data-modal="modal-apps" aria-haspopup="dialog">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <polyline points="4 17 10 11 4 5"/>
-                        <line x1="12" y1="19" x2="20" y2="19"/>
-                    </svg>
-                    <span class="pf-card-title">Application Development</span>
-                    <span class="pf-card-text">Access control, rate limiting, and anomaly detection.</span>
-                    
-                </button>
-
-                <button type="button" class="pf-card" data-modal="modal-course" aria-haspopup="dialog">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <path d="M22 10 12 5 2 10l10 5 10-5Z"/>
-                        <path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/>
-                    </svg>
-                    <span class="pf-card-title">Course Projects</span>
-                    <span class="pf-card-text">AI, Compiler, Database Management System, OOP, FOP.</span>
-                    
-                </button>
-
-            </div>
-
-            <!-- ===================== WINDOW 1: CYBERSECURITY ===================== -->
-            <dialog class="pf-modal" id="modal-security" aria-labelledby="modal-security-title">
-                <div class="pf-modal-head">
-                    <h4 id="modal-security-title">Cybersecurity Projects</h4>
-                    <button type="button" class="pf-close" aria-label="Close window">&times;</button>
-                </div>
-                <div class="pf-modal-body">
-                    <ul class="pf-list">
-
-                        <li class="pf-item">
-                            <div class="pf-item-head">
-                                <h5>ScholarHub User Activity Review</h5>
-                                <span class="pf-status">In progress</span>
-                            </div>
-                            <p>Splunk project that collects and analyzes user activity logs from Student Scholarship Hub to review logins, access patterns, and suspicious behavior.</p>
-                            <p class="pf-tags">Splunk &middot; Log Analysis &middot; Monitoring &middot; Audit Logging</p>
-
-                            <div class="pf-links">
-                                <a href="https://github.com/javeriazia26/Splunk_Labs/tree/main/ScholarHub%20User%20Activity%20Review" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-                            </div>
-                        </li>
-
-                        <li class="pf-item">
-                            <div class="pf-item-head">
-                                <h5>Inter VLAN Routing</h5>
-                            </div>
-                            <p> Configuration of a VLAN-based network using Cisco Packet Tracer.</p>
-                            <p class="pf-tags">Cisco Packet Tracer &middot; Routing &middot; Network Security</p>
-                            <div class="pf-links">
-                                <a href="https://github.com/javeriazia26/Networking_Labs/tree/main/Inter%20VLAN%20Routing" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-                            </div>
-                        </li>
-
-                        <li class="pf-item">
-                            <div class="pf-item-head">
-                                <h5>Enterprise Network</h5>
-                            </div>
-                            <p>Network simulation designed to demonstrate the configuration of a small enterprise network with wired and wireless clients.</p>
-                            <p class="pf-tags">Cisco Packet Tracer &middot; Routing &middot; Network Security</p>
-                            <div class="pf-links">
-                                <a href="https://github.com/javeriazia26/Networking_Labs/tree/main/Enterprise%20Network" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-                            </div>
-                        </li>
-
-                        <li class="pf-item">
-                            <div class="pf-item-head">
-                                <h5>Network Security</h5>
-                            </div>
-                            <p>Network Security project demonstrating VLAN segmentation, inter-VLAN routing, DHCP, secure remote administration with SSH, switch port security, unused-port hardening, and basic ACL-based traffic filtering.</p>
-                            <p class="pf-tags">Cisco Packet Tracer &middot; Routing &middot; Network Security</p>
-                            <div class="pf-links">
-                                <a href="https://github.com/javeriazia26/Networking_Labs/tree/main/Network%20Security" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-                            </div>
-                        </li>
-
-                    </ul>
-                </div>
-            </dialog>
-
-            <!-- ===================== WINDOW 2: APPLICATIONS ===================== -->
-            <dialog class="pf-modal" id="modal-apps" aria-labelledby="modal-apps-title">
-                <div class="pf-modal-head">
-                    <h4 id="modal-apps-title">Application Development</h4>
-                    <button type="button" class="pf-close" aria-label="Close window">&times;</button>
-                </div>
-                <div class="pf-modal-body">
-
-                    <ul class="pf-list">
-
-                        <li class="pf-item">
-                            <div class="pf-item-head">
-                                <h5>Jirzo</h5>
-                                <span class="pf-status">In progress</span>
-                            </div>
-                            <!-- TODO: replace with your real description of Jirzo -->
-                            <p>An agent that will investigate user login behavior using AI to identify potentially unusual login attempts with Supervised Learning.</p>
-                            <p class="pf-tags">Agent &middot; Access Control &middot; Rate Limiting &middot; Anomaly Detection</p>
-                            <div class="pf-links">
-                             <a href="https://github.com/javeriazia26/AI_Labs/tree/main/JIRZO" target="_blank" rel="noopener" class="btn">GitHub</a>   
-                            </div>
-
-                        </li>
-                        <li class="pf-item">
-                            <div class="pf-item-head">
-                            <h5>Jirflux App</h5>
-                                
-                            </div>
-                            <p>JirFlux lets teams plan projects, break them into work items, assign people, discuss the work and attach files, with access that is controlled per project instead of by one global admin and user split.</p>
-                            <p class="pf-tags">Flask &middot; RBAC &middot; OAuth &middot; OTP Verification &middot; 2FA &middot; Encryption &middot; File Uploads &middot; SQLAlchemy</p>
-                            
-                            <div class="pf-links">
-                            <a href="https://github.com/javeriazia26/Flask_Applications/tree/main/JirFlux%20App" target="_blank" rel="noopener" class="btn">GitHub</a>
-                            <a href="https://jirflux.vercel.app/" target="_blank" rel="noopener" class="btn btn-outline">Demo</a>
-                            </div>
-                        </li>
-
-                        <li class="pf-item">
-                            <div class="pf-item-head">
-                                <h5>Student Scholarship Hub</h5>
-                            </div>
-                            <p>ScholarHub is a Flask-based web application developed to manage student scholarships, academic records, and administrative operations.</p>
-                           
-                            <p class="pf-tags">Flask &middot; RBAC &middot; Password Hashing &middot; REST API &middot; Encryption &middot; OTP Verification &middot; Audit Logging &middot; PostgreSQL</p>
-                            <div class="pf-links">
-                            <a href="https://github.com/javeriazia26/Flask_Applications/tree/main/Student%20Scholaship%20Hub%20App" target="_blank" rel="noopener" class="btn">GitHub</a>
-                            <a href="https://scholarship-hub-nu.vercel.app/" target="_blank" rel="noopener" class="btn btn-outline">Demo</a>
-                            </div>
-                        </li>
-
-
-                    </ul>
-                </div>
-            </dialog>
-
-            <!-- ===================== WINDOW 3: COURSE PROJECTS ===================== -->
-            <dialog class="pf-modal" id="modal-course" aria-labelledby="modal-course-title">
-                <div class="pf-modal-head">
-                    <h4 id="modal-course-title">Course Projects</h4>
-                    <button type="button" class="pf-close" aria-label="Close window">&times;</button>
-                </div>
-                <div class="pf-modal-body">
-                    <ul class="pf-list">
-
-                        <li class="pf-item">
-                            <div class="pf-item-head">
-                                <h5>Compiler Design</h5>
-                                <span class="pf-status">In progress</span>
-                            </div>
-                            <!-- TODO: add title, description, and GitHub link -->
-                            <p>Compiler front end for tiny langugae using Flex for lexical analysis and Bison for parsing. Currently under development.</p>
-                            <p class="pf-tags">C &middot; Flex &middot; Bison</p>
-
-                            <div class="pf-links">
-
-                                <a href="https://github.com/javeriazia26/CC_Labs" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-                            </div>
-                        </li>
-
-                        <li class="pf-item">
-                            <div class="pf-item-head">
-                                <h5>Leclerc's Podium Predictor</h5>
-                            </div>
-                            <!-- TODO: add title, description, and GitHub link -->
-                            <p>Predicts whether Charles Leclerc will finish on the podium in an F1 race using a decision tree. 73% accuracy, 67.81% precision, 89.21% recall. </p>
-                            <p class="pf-tags">AI-Studio &middot; Supervised Learning &middot; Decision Tree </p>
-                            <div class="pf-links">
-
-                                <a href="https://github.com/javeriazia26/AI_Labs/tree/main/Podium%20Predictor" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-                            </div>
-
-                        </li>
-
-                        <li class="pf-item">
-                            <div class="pf-item-head">
-                                <h5>Scholarship Funding Management System</h5>
-                            </div>
-                            <p>Normalized relational database for scholarship funding records, deployed across systems with Oracle Data Pump and schema migration.</p>
-                            <p class="pf-tags">Oracle &middot; SQL &middot; ER Diagram &middot; 3NF &middot; Data Pump</p>
-                            <div class="pf-links">
-                                <a href="https://github.com/javeriazia26/DBS_Labs/tree/main/SFMS" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-                            </div>
-                        </li>
-
-                        <li class="pf-item">
-                            <div class="pf-item-head">
-                                <h5>Bank Account Management System</h5>
-                            </div>
-                            <p>Simple Banking Environment where users can create accounts, deposit money, withdraw money, and check balances.</p>
-                            <p class="pf-tags">Python &middot; OOP &middot; GUI &middot; Tkinter</p>
-                            <div class="pf-links">
-                                <a href="https://github.com/javeriazia26/PyGUI_Labs/tree/main/Bank%20Account%20Management" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-                            </div>
-                        </li>
-
-                         <li class="pf-item">
-                            <div class="pf-item-head">
-                                <h5>Library Management System</h5>
-                            </div>
-                            <p>User-friendly Interface for managing books, members, and borrowing transactions while demonstrating Object-Oriented Programming concepts.</p>
-                            <p class="pf-tags">Python &middot; OOP &middot; GUI &middot; Tkinter</p>
-                            <div class="pf-links">
-                                <a href="https://github.com/javeriazia26/PyGUI_Labs/tree/main/Liabrary_Management_System" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-                            </div>
-                        </li>
-
-                        <li class="pf-item">
-                            <div class="pf-item-head">
-                                <h5>FUUAST Student GPA Record System</h5>
-                            </div>
-                            <p>Graphical User Interface (GUI) for entering and displaying student academic information such as name, father's name, roll number, program, semester, and GPA.</p>
-                            <p class="pf-tags">C &middot; FOP &middot; GUI &middot; GTK </p>
-                            <div class="pf-links">
-                                <a href="https://github.com/javeriazia26/CGUI_Labs/tree/main/Student_GPA_System" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-                            </div>
-                        </li>  
-
-                        <li class="pf-item">
-                            <div class="pf-item-head">
-                                <h5>Tic Tac Toe</h5>
-                            </div>
-                            <p> The game provides a graphical 3×3 board where two players can play against each other by taking turns as X and O.</p>
-                            <p class="pf-tags">C &middot; FOP &middot; GUI &middot; GTK </p>
-                            <div class="pf-links">
-                                <a href="https://github.com/javeriazia26/CGUI_Labs/tree/main/tic_tac_toe_game" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
-                            </div>
-                        </li>
-
-
-
-                    </ul>
-                </div>
-            </dialog>
-
-        </section>
-
-        <section id="certificates" class="section">
-            <div class="container">
-                <h2 class="section-title">Certificates</h2>
-
-                <div class="timeline">
-                <div class="timeline-line"></div>
-
-                <div class="timeline-item timeline-left">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card">
-                    <span class="timeline-date">August - 2026</span>
-                    <h3>Introduction to Cybersecurity</h3>
-                    <p class="timeline-issuer">Cisco Network Academy</p>
-                    <p class="timeline-desc">Completed Cisco's Introduction to Cybersecurity, building a strong foundation in cybersecurity principles, common threats, network security, and risk management.</p>
-                    <div class="certificate-actions">
-                        <a href="{{ url_for('static', filename='image/certificates/intro_to_cybersecurity.pdf') }}" target="_blank" class="btn">View Certificate</a>
-                        <a href="https://www.credly.com/badges/06bde0fe-f93c-426b-91fd-c548f07ee18b" target="_blank" class="btn btn-outline">View Credential</a>
-                    </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item timeline-right">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card">
-                    <span class="timeline-date">August - 2026</span>
-                    <h3>Networking Basics</h3>
-                    <p class="timeline-issuer">Cisco Network Academy</p>
-                    <p class="timeline-desc">Completed Networking Basics, expanding my knowledge of network fundamentals, protocols, and configurations with hands-on projects.</p>
-                    <div class="certificate-actions">
-                        <a href="{{ url_for('static', filename='image/certificates/networking_basics.pdf') }}" target="_blank" class="btn">View Certificate</a>
-                        <a href="https://www.credly.com/badges/a7c620a1-9035-48a1-a33e-3063819017d1/public_url" target="_blank" class="btn btn-outline">View Credential</a>
-                    </div>
-                    </div>
-                </div>
-
-                <!-- <div class="timeline-item timeline-left">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card">
-                    <span class="timeline-date">2023</span>
-                    <h3>Certification Name</h3>
-                    <p class="timeline-issuer">Issuing Organization</p>
-                    <p class="timeline-desc">Short description of what this certification covers.</p>
-                    </div>
-                </div>
-                </div>
-            </div> -->
-        </section>
-
-        <section id="github">
-
-            <span class="section-label">GITHUB STATISTICS</span>
-            <h3>Live development activity from GitHub.</h3>
-
-            <div class="github-grid">
-
-                <div class="about-card">
-                    <h4>GitHub Stats</h4>
-                    <p class="muted">Linked to the live GitHub profile for repositories, contributions, and activity.</p>
-                </div>
-
-                <div class="about-card">
-                    <h4>Languages</h4>
-                    <p class="muted">Python, SQL, C, HTML, and CSS across backend, database, and desktop projects.</p>
-                </div>
-
-            </div>
-
-        </section>
-
-        <section id="contact">
-
-            <div class="contact-card">
-
-                <span class="section-label">CONTACT</span>
-                <h3>Let's connect about backend, database, or cybersecurity opportunities.</h3>
-
-                <div class="contact-info">
-                    <span class="contact-pill">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <rect x="2" y="4" width="20" height="16" rx="2"/>
-                            <path d="m22 6-10 7L2 6"/>
-                        </svg>
-                        javeriazia26@gmail.com
-                    </span>
-                    <span class="contact-pill">
-                        <a href="https://github.com/javeriazia26" target="_blank">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.5.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.4-1.2 3.4-1.2.6 1.7.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.7 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/>
-                            </svg>
-                            javeria-zia
-                        </a>
-                    </span>
-                    <span class="contact-pill">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
-                            <circle cx="12" cy="10" r="3"/>
-                        </svg>
-                        Karachi, Pakistan
-                    </span>
-                </div>
-
-                <div class="contact-actions">
-                    <a href="mailto:javeriazia26@gmail.com" class="btn">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <rect x="2" y="4" width="20" height="16" rx="2"/>
-                            <path d="m22 6-10 7L2 6"/>
-                        </svg>
-                        Email Me
-                    </a>
-                    <a href="https://github.com/javeriazia26" target="_blank" class="btn btn-outline">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.4-1.3-5.4-5.9 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.5.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.4-1.2 3.4-1.2.6 1.7.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.7 5.6-5.4 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/>
-                        </svg>
-                        GitHub
-                    </a>
-                    <a href="https://www.linkedin.com/in/javeriazia26" target="_blank" class="btn btn-outline">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M20.4 20.4h-3.5v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 3v5.5H9.5V9h3.4v1.6h.05c.5-.9 1.6-1.8 3.3-1.8 3.6 0 4.2 2.4 4.2 5.4v6.2ZM5.3 7.4a2 2 0 1 1 0-4.1 2 2 0 0 1 0 4.1ZM7.1 20.4H3.6V9h3.5v11.4Z"/>
-                        </svg>
-                        LinkedIn
-                    </a>
-                </div>
-
-            </div>
-
-        </section>
-
-    <footer>
-        <p>Designed and Developed by Javeria Zia</p>
-        <p>
-            <a href="https://www.linkedin.com/in/javeriazia26" target="_blank">LinkedIn</a>
-            &middot;
-            <a href="https://github.com/javeriazia26" target="_blank">GitHub</a>
-        </p>
-    </footer>
-
-    </main>
-
+<header class="nav">
+  <div class="nav__bar">
+    <a href="#top" class="nav__logo"><i>◐</i> Javeria Zia</a>
+    <nav class="nav__links">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certs">Certificates</a><a href="#contact">Contact</a>
+    </nav>
+    <a href="{{ url_for('static', filename='image/Resume.pdf') }}" target="_blank" class="nav__cta">Resume</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="hero__pin" id="pin">
+      <canvas id="bh" aria-hidden="true"></canvas>
+      <div class="hero__copy">
+        <h1><span class="mask"><span>Javeria</span></span><span class="mask"><span>Zia</span></span></h1>
+        <p class="hero__role">Computer science student, SOC analyst in training and backend developer. I build secure Flask apps and read the logs they leave behind.</p>
+      </div>
+      <span class="hero__scroll">Scroll to explore ↓</span>
+      <div class="hero__flood" id="flood" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="why" id="about-lead">
+    <div class="wrap">
+      <p id="statement">I build backend systems with security in mind: databases that stay normalized, logins that can’t be guessed, and logs in Splunk that show who did what.</p>
+      <div class="btnrow">
+        <a class="pill" href="#projects">View projects</a>
+        <a class="pill ghost" href="https://raw.githubusercontent.com/javeriazia26/Resume/main/Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap row">
+      <div>
+        <h2 class="display">About <em>me</em></h2>
+        <p>I’m a Computer Science student specializing in cybersecurity. My coursework in database systems, Artificial Intelligence and Natural Language Processing shapes how I approach security, from building secure backend applications to analyzing logs in Splunk and spotting suspicious activity.</p>
+        <p>I enjoy solving real problems with software and I learn by building rather than only following tutorials. My projects include Flask apps with role-based access control, OTP and two-factor login, encryption and audit logging, plus an AI agent that looks for unusual login behavior.</p>
+        <p>I’m aiming for work in backend development, database design and security monitoring, where I can apply what I learn in class to practical security problems.</p>
+        <h3>What I work on</h3>
+        <div class="tags"><span>Backend development</span><span>Database design</span><span>Cybersecurity</span><span>Log analysis</span><span>Machine learning</span></div>
+      </div>
+      <div class="aside">
+        <dl>
+          <div><dt>University</dt><dd>FUUAST</dd></div>
+          <div><dt>CGPA</dt><dd>3.67 / 4.00</dd></div>
+          <div><dt>Focus</dt><dd>Backend, databases</dd></div>
+          <div><dt>Also</dt><dd>Cybersecurity</dd></div>
+        </dl>
+        <div class="edu">
+          <h3>Education</h3>
+          <p>BS in Computer Science, Federal Urdu University of Arts, Science and Technology. CGPA 3.67 / 4.00.</p>
+          <ul>
+            <li>Database Management Systems</li>
+            <li>Data Structures and Algorithms</li>
+            <li>Object-Oriented Programming</li>
+            <li>Artificial Intelligence</li>
+            <li>Software Project Management</li>
+            <li>Fundamentals of Programming</li>
+          </ul>
+        </div>
+        <div class="edu">
+          <h3>Certificates</h3>
+          <p>Introduction to Cybersecurity and Networking Basics, both from Cisco Networking Academy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <div class="wrap">
+      <h2 class="display">Backend foundations,<br><em>security depth</em></h2>
+      <div class="grid">
+        <div class="sk"><h3>Languages</h3><p>Python, C, SQL, HTML, CSS, JavaScript</p></div>
+        <div class="sk hot"><h3>Backend</h3><p>Flask, SQLAlchemy, Flask-Login, Flask-WTF, Jinja2, Supabase</p></div>
+        <div class="sk"><h3>Databases</h3><p>SQLite, Oracle, PostgreSQL, normalization, database design</p></div>
+        <div class="sk"><h3>Security</h3><p>Authentication, RBAC, OAuth, hashing, parameterized queries, audit logging, REST APIs, encryption</p></div>
+        <div class="sk"><h3>AI</h3><p>Predictive analysis, threat detection, security monitoring, feature engineering</p></div>
+        <div class="sk"><h3>Tools</h3><p>Git, GitHub, VS Code, Oracle SQL Developer, SQL Server, Neon, Vercel, AI Studio, Colab</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="wrap">
+      <h2 class="display">Things I’ve <em>built</em></h2>
+      <div class="chips" role="tablist" id="tabs"></div>
+      <ul class="plist" id="plist"></ul>
+    </div>
+  </section>
+
+  <section class="certs" id="certs">
+    <div class="wrap">
+      <h2 class="display">Certificates</h2>
+      <div class="tl">
+        <div class="cert"><div class="card">
+          <time>August 2026</time>
+          <h3>Introduction to Cybersecurity</h3>
+          <p class="by">Cisco Networking Academy</p>
+          <p class="d">Core cybersecurity principles, common threats, network security and risk management.</p>
+          <div class="links"><a href="{{ url_for('static', filename='image/certificates/intro_to_cybersecurity.pdf') }}" target="_blank">View certificate</a><a href="https://www.credly.com/badges/06bde0fe-f93c-426b-91fd-c548f07ee18b" target="_blank" rel="noopener">View credential</a></div>
+        </div></div>
+        <div class="cert"><div class="card">
+          <time>August 2026</time>
+          <h3>Networking Basics</h3>
+          <p class="by">Cisco Networking Academy</p>
+          <p class="d">Network fundamentals, protocols and configuration, with hands-on projects.</p>
+          <div class="links"><a href="{{ url_for('static', filename='image/certificates/networking_basics.pdf') }}" target="_blank">View certificate</a><a href="https://www.credly.com/badges/a7c620a1-9035-48a1-a33e-3063819017d1/public_url" target="_blank" rel="noopener">View credential</a></div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gh" id="github">
+    <div class="wrap">
+      <h2 class="display">Live on <em>GitHub</em></h2>
+      <div class="two">
+        <div><h3>Activity</h3><p>This is where your live stats card will go (repositories, contributions, streak) once you connect the GitHub API.</p></div>
+        <div><h3>Languages</h3><p>Python, SQL, C, HTML and CSS across backend, database and desktop projects.</p>
+          <div class="langs" aria-hidden="true"><i style="flex:5;--a:1"></i><i style="flex:3;--a:.75"></i><i style="flex:2;--a:.55"></i><i style="flex:2;--a:.4"></i><i style="flex:1;--a:.25"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2 class="display">Let’s talk about the <em>dark</em> parts of systems</h2>
+      <div class="acts">
+        <a class="pill" href="mailto:javeriazia26@gmail.com">Email me</a>
+        <a class="pill ghost" href="https://github.com/javeriazia26" target="_blank" rel="noopener">GitHub</a>
+        <a class="pill ghost" href="https://www.linkedin.com/in/javeriazia26" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="meta">javeriazia26@gmail.com · Karachi, Pakistan</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Designed and developed by Javeria Zia</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
 </body>
 </html>
-
-<script>
-    
-    (function () {
-        var root = document.documentElement;
-
-        document.querySelectorAll('#projects .pf-card').forEach(function (card) {
-            card.addEventListener('click', function () {
-                var modal = document.getElementById(card.dataset.modal);
-                modal.showModal();
-                root.classList.add('pf-lock');
-            });
-        });
-
-        document.querySelectorAll('#projects .pf-modal').forEach(function (modal) {
-            // Close button
-            modal.querySelector('.pf-close').addEventListener('click', function () {
-                modal.close();
-            });
-
-            // Click on the dark backdrop closes the window
-            modal.addEventListener('click', function (e) {
-                if (e.target === modal) modal.close();
-            });
-
-            // Esc key and all other closes end up here
-            modal.addEventListener('close', function () {
-                root.classList.remove('pf-lock');
-            });
-        });
-    })();
-</script>
