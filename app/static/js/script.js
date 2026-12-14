@@ -13,7 +13,7 @@ const DATA = {
   ],
   "Course work": [
     {t:"Compiler Design",s:"In progress",d:"Compiler front end for a tiny language using Flex for lexical analysis and Bison for parsing.",g:"C · Flex · Bison",l:[["GitHub","https://github.com/javeriazia26/CC_Labs"]]},
-    {t:"Leclerc’s Podium Predictor",d:"Decision tree that predicts whether Charles Leclerc finishes on the podium. 73% accuracy, 67.81% precision, 89.21% recall.",g:"Supervised learning · Decision tree",l:[["GitHub","https://github.com/javeriazia26/AI_Labs/tree/main/Podium%20Predictor"]]},
+    {t:"Leclerc’s Podium Predictor",d:"Decision tree that predicts whether Charles Leclerc finishes on the podium. 75% accuracy, 71.78% precision, 82.14% recall.",g:"Supervised learning · Decision tree",l:[["GitHub","https://github.com/javeriazia26/AI_Labs/tree/main/Podium%20Predictor"]]},
     {t:"Scholarship Funding Management System",d:"Normalized relational database for scholarship funding, deployed across systems with Oracle Data Pump and schema migration.",g:"Oracle · SQL · 3NF · Data Pump",l:[["GitHub","https://github.com/javeriazia26/DBS_Labs/tree/main/SFMS"]]},
     {t:"Bank Account Management",d:"Create accounts, deposit, withdraw and check balances in a simple banking GUI.",g:"Python · OOP · Tkinter",l:[["GitHub","https://github.com/javeriazia26/PyGUI_Labs/tree/main/Bank%20Account%20Management"]]},
     {t:"Library Management System",d:"Manage books, members and borrowing, demonstrating object-oriented design.",g:"Python · OOP · Tkinter",l:[["GitHub","https://github.com/javeriazia26/PyGUI_Labs/tree/main/Liabrary_Management_System"]]},
