@@ -1,6 +1,4 @@
-import os, requests
-
-from flask import Blueprint, abort, jsonify, render_template
+from flask import Blueprint, render_template
 
 home_bp = Blueprint('home', __name__)
 
